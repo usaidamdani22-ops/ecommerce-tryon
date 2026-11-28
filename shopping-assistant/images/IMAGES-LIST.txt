@@ -1,0 +1,9 @@
+Products ki images in naamon se is folder mein rakhein (square 800x800, .jpg):
+smart-watch.jpg
+wireless-earbuds.jpg
+mens-tshirt.jpg
+womens-handbag.jpg
+running-shoes.jpg
+backpack.jpg
+sunglasses.jpg
+water-bottle.jpg

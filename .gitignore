@@ -1,0 +1,25 @@
+# secrets - never commit
+.env
+**/.env
+# python / node
+__pycache__/
+*.pyc
+node_modules/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+# local recordings (host videos on YouTube/Drive instead, see docs/DEMO-VIDEOS.md)
+*.mp4
+*.mov
+*.mkv
+# virtual try-on: private user photos, caches, downloaded models, virtualenv
+virtual-try-on/outputs/
+virtual-try-on/data_cache/
+virtual-try-on/models/*.task
+virtual-try-on/.venv/
+.venv/
+venv/
+
+# keep the folder, ignore downloaded models
+!virtual-try-on/models/.gitkeep

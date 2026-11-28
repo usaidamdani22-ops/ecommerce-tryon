@@ -1,0 +1,21 @@
+<!-- Add this to a product page only when the store owner/admin permits third-party embeds.
+     Replace the URL with your deployed HTTPS Virtual Try-On domain and URL-encode the product image URL. -->
+<button type="button" onclick="document.getElementById('virtual-tryon-frame').scrollIntoView({behavior:'smooth'})">
+  Try it on
+</button>
+<iframe
+  id="virtual-tryon-frame"
+  src="https://YOUR-TRYON-DOMAIN.example/?productImage=https%3A%2F%2FSTORE-CDN.example%2Fshirt.jpg"
+  title="Virtual Try-On"
+  loading="lazy"
+  allow="camera; fullscreen"
+  style="display:block;width:100%;max-width:1100px;height:820px;border:0;border-radius:16px"
+></iframe>
+
+<!-- Notes:
+1. This iframe example is for a website you control or are authorized to modify.
+2. Product-image auto-load needs the image host to permit browser CORS requests.
+3. Serve the widget over HTTPS in production so camera access works.
+4. Never put DECART_API_KEY in this page; set it on the backend server.
+5. For a true Daraz integration, confirm official permission/platform access first.
+-->

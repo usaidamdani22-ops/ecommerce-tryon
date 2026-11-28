@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="icon" href="images/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/pro.css"><meta name="description" content="MyStore Karachi: online shop with AI virtual try-on, voice shopping assistant and cash on delivery."><title>MyStore – Online Shop</title>
+</head><body>
+<div class="announce">🚚 Cash on delivery across Pakistan &nbsp;·&nbsp; ✨ New: AI virtual try-on &nbsp;·&nbsp; 🎙️ Talk to Sam, our voice assistant</div>
+<header><a class="logo" href="index.html">My<span>Store</span></a><nav><a class="on" href="index.html">Shop</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+<input id="q" type="search" placeholder="Search products" aria-label="Search products">
+<button class="savedbtn" id="savedbtn" aria-pressed="false" aria-label="Show saved items">♡ Saved <span id="savedcnt">0</span></button>
+<button class="cartbtn" id="open">Cart (<span id="cnt">0</span>)</button></header>
+<section class="hero"><div class="hero-copy"><small>New season deals · Karachi</small><h1>Shop smart. Try it on first.</h1><p>Hand-picked fashion and everyday products at fair prices. See clothes on yourself with AI, ask Sam by voice, and pay cash on delivery.</p><div class="hero-cta"><a class="cta" href="#shop">Shop now</a><a class="cta ghost" href="#features">How try-on works</a></div><div class="stats"><div><b>48</b><span>Products</span></div><div><b>27</b><span>Try-on items</span></div><div><b>COD</b><span>Pay on delivery</span></div></div></div><div class="hero-art" aria-hidden="true"><img src="images/white-oversized-tshirt.jpg" alt=""><img src="images/denim-jacket.jpg" alt=""><img src="images/sunglasses-aviator.jpg" alt=""></div></section>
+<section class="trust"><div>Cash on delivery<span>Pay when you receive</span></div><div>Fast delivery<span>Quick dispatch on every order</span></div><div>Easy support<span>Reply on WhatsApp same day</span></div></section>
+<section class="features" id="features"><h2>Shopping, made smarter</h2><div class="fgrid"><article><i>✨</i><h3>AI virtual try-on</h3><p>Press <b>Try on</b> on any clothing or eyewear item. Upload a photo for a quick preview or use your camera for a live try-on.</p></article><article><i>🎙️</i><h3>Voice assistant Sam</h3><p>Tap the mic and speak in English or Urdu. Sam searches, compares, manages your cart and prepares your WhatsApp order. He can talk back too.</p></article><article><i>🧠</i><h3>Smart recommendations</h3><p>Open any product to see similar items picked by a machine-learning model, so you always find the right match.</p></article></div></section>
+<div class="bar" id="shop"><div class="chips" id="chips"></div><select id="sort" aria-label="Sort"><option value="">Featured</option><option value="asc">Price: low to high</option><option value="desc">Price: high to low</option></select></div>
+<main class="grid" id="grid"></main>
+<footer><div class="fc"><div><b>MyStore</b><p>Quality everyday products at fair prices, delivered across Pakistan with cash on delivery. Try clothes on virtually before you buy.</p><p class="fcontact">📍 Karachi, Pakistan<br>✉️ <a href="mailto:usaid.amdani22@gmail.com">usaid.amdani22@gmail.com</a></p></div><div><b>Pages</b><a href="index.html">Shop</a><a href="about.html">About us</a><a href="contact.html">Contact</a></div><div><b>Help</b><a href="contact.html">Order help</a><a href="contact.html">WhatsApp support</a><a href="mailto:usaid.amdani22@gmail.com">Email us</a></div></div><div class="copy">© <span id="yr">2026</span> MyStore, Karachi. All rights reserved.</div></footer>
+<div id="ov"></div><div id="toast" role="status"></div>
+<dialog id="qv" aria-labelledby="qv-t"></dialog>
+<aside id="drawer" aria-label="Cart">
+<div class="dh">Your cart <button class="x" id="close" aria-label="Close cart">×</button></div>
+<div id="items"></div>
+<div class="df"><div class="tot"><span>Total</span><span id="tot">Rs. 0</span></div>
+<input id="nm" placeholder="Full name" aria-label="Full name" autocomplete="name"><input id="ph" type="tel" placeholder="Phone number" aria-label="Phone number" autocomplete="tel"><textarea id="ad" rows="2" placeholder="Delivery address" aria-label="Delivery address" autocomplete="street-address"></textarea>
+<button class="go" id="go">Place order on WhatsApp</button><div class="note">Payment: cash on delivery.</div></div>
+</aside>
+<script src="js/config.js"></script><script src="js/synonyms.js"></script><script src="js/store-core.js"></script><script src="js/app.js"></script><script src="js/boot.js"></script><script>document.getElementById("yr").textContent=new Date().getFullYear()</script>
+</body></html>

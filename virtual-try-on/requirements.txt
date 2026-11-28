@@ -1,0 +1,8 @@
+mediapipe
+opencv-python
+numpy
+pillow
+rembg
+onnxruntime
+gradio_client
+decart[realtime]

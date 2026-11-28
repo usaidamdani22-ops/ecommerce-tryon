@@ -1,0 +1,12 @@
+{
+  "name": "mystore-tests",
+  "private": true,
+  "description": "Browser end-to-end tests for MyStore + the Sam assistant. The website itself has no npm dependencies.",
+  "type": "module",
+  "scripts": {
+    "e2e": "node e2e.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1"
+  }
+}

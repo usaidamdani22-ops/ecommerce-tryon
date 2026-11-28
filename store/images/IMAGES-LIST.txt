@@ -1,0 +1,41 @@
+Products ki images in naamon se is folder mein rakhein (square 800x800, .jpg):
+smart-watch.jpg
+wireless-earbuds.jpg
+mens-tshirt.jpg
+womens-handbag.jpg
+running-shoes.jpg
+backpack.jpg
+sunglasses.jpg
+water-bottle.jpg
+
+ADDED DEMO PRODUCTS (IDs 19-48): Replace each corresponding SVG with a real product image using the exact filename in js/config.js.
+19: Women's Floral Blouse -> women-floral-blouse.svg
+20: Women's Pink Crop Top -> women-pink-crop-top.svg
+21: Women's White Casual Shirt -> women-white-shirt.svg
+22: Women's Black Hoodie -> women-black-hoodie.svg
+23: Women's Denim Jacket -> women-denim-jacket.svg
+24: Women's Summer Frock -> women-summer-frock.svg
+25: Women's Knit Sweater -> women-knit-sweater.svg
+26: Men's Navy Polo Shirt -> men-navy-polo.svg
+27: Men's Red Hoodie -> men-red-hoodie.svg
+28: Men's Grey Joggers -> men-grey-joggers.svg
+29: Men's Formal Shirt -> men-formal-shirt.svg
+30: Men's Cargo Pants -> men-cargo-pants.svg
+31: Men's Puffer Jacket -> men-puffer-jacket.svg
+32: Women's Running Shoes -> women-running-shoes.svg
+33: Men's Casual Sneakers -> men-sneakers.svg
+34: Women's Tote Bag -> women-tote-bag.svg
+35: Leather Wallet -> leather-wallet.svg
+36: Silver Pendant Necklace -> silver-necklace.svg
+37: Rose Gold Watch -> rose-gold-watch.svg
+38: Round Frame Glasses -> round-glasses.svg
+39: Cat Eye Sunglasses -> cat-eye-sunglasses.svg
+40: Wireless Keyboard -> wireless-keyboard.svg
+41: Bluetooth Speaker -> bluetooth-speaker.svg
+42: Power Bank 20000mAh -> power-bank.svg
+43: USB-C Fast Charger -> usb-c-charger.svg
+44: Laptop Stand -> laptop-stand.svg
+45: Ceramic Coffee Mug -> coffee-mug.svg
+46: Desk Lamp -> desk-lamp.svg
+47: Cotton Bedsheet Set -> bedsheet.svg
+48: Travel Duffel Bag -> duffel-bag.svg
